@@ -1,4 +1,4 @@
-const CACHE_NAME = "quizzy-v10";
+const CACHE_NAME = "quizzy-v11";
 const APP_SHELL = [
   "./",
   "./index.html",
