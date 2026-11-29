@@ -1,4 +1,4 @@
-const CACHE_NAME = "quizzy-v11";
+const CACHE_NAME = "quizzy-v12";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -31,7 +31,10 @@ const APP_SHELL = [
   "./dragon-volcanico.svg",
   "./dragon-marino.svg",
   "./dragon-galactico.svg",
-  "./dragon-cristal.svg"
+  "./dragon-cristal.svg",
+  "./draco-bebe.svg",
+  "./draco-joven.svg",
+  "./draco-supremo.svg"
 ];
 
 self.addEventListener("install", event => {
