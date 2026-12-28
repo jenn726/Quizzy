@@ -1,8 +1,8 @@
 {
   "name":"quizzy-android",
-  "version":"1.0.0",
+  "version":"1.1.0",
   "private":true,
-  "description":"Quizzy 1.0 Android wrapper",
+  "description":"Quizzy 1.1 Android wrapper",
   "scripts":{
     "android:add":"npx cap add android",
     "android:sync":"npx cap sync android",
